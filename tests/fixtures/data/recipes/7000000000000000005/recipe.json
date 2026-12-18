@@ -1,0 +1,26 @@
+{
+  "title": "Crème brûlée (hors livre)",
+  "category": "dessert",
+  "servings": null,
+  "prep_time_min": null,
+  "cook_time_min": null,
+  "ingredients": [
+    {
+      "name": "crème",
+      "quantity": "50",
+      "unit": "cl"
+    }
+  ],
+  "steps": [
+    "Cuire."
+  ],
+  "tags": [],
+  "id": "7000000000000000005",
+  "kind": "video",
+  "source_url": "https://www.tiktok.com/@x/video/7000000000000000005",
+  "creator": null,
+  "imported_at": "2026-10-01T00:00:00Z",
+  "reviewed": true,
+  "in_book": false,
+  "photo": null
+}

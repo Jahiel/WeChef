@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.tiktok.com/@lapetitecharlotte3/photo/7635940551019269398",
+    "note": "slideshow: recipe written on the images (OCR). Known gap: the caption is prose about the restaurant, so title, chapter and steps come from it and are wrong; the image text only adds a flat ingredient list. Fixed by hand or with the Gemini backup.",
+    "expected": {
+      "ingredients": ["radis", "sucre", "vinaigre", "eau"]
+    }
+  },
+  {
+    "url": "https://www.tiktok.com/@ansonskitchen1/video/7599731906015513878",
+    "note": "not a recipe: 16 s knife technique, English title-only caption; imported as a draft to delete",
+    "expected": {
+      "title": "Cutting garlic",
+      "category": "plat",
+      "ingredients": []
+    }
+  }
+]

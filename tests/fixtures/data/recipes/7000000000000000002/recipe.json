@@ -1,0 +1,42 @@
+{
+  "title": "Pâtes #1 *gratinées* _au_ four $5 @chef <b>",
+  "category": "plat",
+  "servings": 2,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "ingredients": [
+    {
+      "name": "pâtes #rigatoni",
+      "quantity": "200",
+      "unit": "g"
+    },
+    {
+      "name": "crème *épaisse*",
+      "quantity": "20",
+      "unit": "cl"
+    },
+    {
+      "name": "gruyère <râpé>",
+      "quantity": "80",
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Cuire les pâtes 2 min de moins que #indiqué.",
+    "Mélanger avec la crème, poivrer : *pas* de sel _ici_.",
+    "Gratiner 15 min à 200 °C, servir à $table @midi <chaud>."
+  ],
+  "tags": [
+    "pâtes",
+    "gratin"
+  ],
+  "id": "7000000000000000002",
+  "kind": "photo",
+  "source_url": "https://www.tiktok.com/@x/video/7000000000000000002",
+  "creator": "@chef_photo",
+  "imported_at": "2026-10-01T00:00:00Z",
+  "reviewed": true,
+  "in_book": true,
+  "notes": "Se garde 2 jours au frais.\n\n#panic(\"boom\") *pas du gras* $5 <b> @chef",
+  "photo": "photo.jpg"
+}

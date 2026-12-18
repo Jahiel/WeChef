@@ -1,0 +1,45 @@
+{
+  "title": "Pancakes de courgette façon croque-monsieur",
+  "category": "plat",
+  "servings": 1,
+  "prep_time_min": 10,
+  "cook_time_min": 10,
+  "ingredients": [
+    {
+      "name": "courgette",
+      "quantity": "1",
+      "unit": null
+    },
+    {
+      "name": "œuf",
+      "quantity": "1",
+      "unit": null
+    },
+    {
+      "name": "farine",
+      "quantity": "3",
+      "unit": "c. à soupe"
+    },
+    {
+      "name": "jambon",
+      "quantity": "1",
+      "unit": "tranche"
+    }
+  ],
+  "steps": [
+    "Râper la courgette et la presser.",
+    "Mélanger avec l'œuf et la farine.",
+    "Cuire en deux galettes, garnir de jambon, refermer."
+  ],
+  "tags": [
+    "courgette"
+  ],
+  "id": "7000000000000000003",
+  "kind": "video",
+  "source_url": "https://www.tiktok.com/@x/video/7000000000000000003",
+  "creator": "@chef_test",
+  "imported_at": "2026-10-01T00:00:00Z",
+  "reviewed": true,
+  "in_book": true,
+  "photo": null
+}

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.coverage
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# WeChef data (outside git)
+/data/
+
+# Front end
+frontend/node_modules/
+src/wechef/web/dist/
+
+# Claude Code (local)
+.claude/
+CLAUDE.md
+CLAUDE.local.md

@@ -1,0 +1,12 @@
+{
+  "_type": "playlist",
+  "id": "7689927480333060867",
+  "title": "chef_test-Apero",
+  "entries": [
+    {"_type": "url", "ie_key": "TikTok", "id": "7693869477749869846", "url": "https://www.tiktok.com/@chef_test/video/7693869477749869846", "title": "Pancake de courgette", "duration": 34},
+    {"_type": "url", "ie_key": "TikTok", "id": "7635940551019269398", "url": "https://www.tiktok.com/@chef_photo/video/7635940551019269398", "title": "Pickles", "duration": 60},
+    {"_type": "url", "ie_key": "TikTok", "id": "7154779817311751429", "url": "https://evil.example/@x/video/7154779817311751429"},
+    {"_type": "url", "ie_key": "TikTok", "id": "7154779817311751430", "url": "https://www.tiktok.com/@x/video/1"},
+    {"_type": "url", "ie_key": "TikTok", "id": "../../etc", "url": "https://www.tiktok.com/@x/video/../../etc"}
+  ]
+}

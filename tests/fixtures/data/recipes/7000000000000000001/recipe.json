@@ -1,0 +1,41 @@
+{
+  "title": "Rillettes de thon express",
+  "category": "aperitif",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": null,
+  "ingredients": [
+    {
+      "name": "thon au naturel",
+      "quantity": "1",
+      "unit": "boîte"
+    },
+    {
+      "name": "fromage frais",
+      "quantity": "150",
+      "unit": "g"
+    },
+    {
+      "name": "citron",
+      "quantity": "½",
+      "unit": null
+    }
+  ],
+  "steps": [
+    "Égoutter le thon.",
+    "Écraser avec le fromage frais et le jus de citron.",
+    "Réserver au frais 1 h."
+  ],
+  "tags": [
+    "thon",
+    "apéritif"
+  ],
+  "id": "7000000000000000001",
+  "kind": "video",
+  "source_url": "https://www.tiktok.com/@x/video/7000000000000000001",
+  "creator": "@chef_test",
+  "imported_at": "2026-10-01T00:00:00Z",
+  "reviewed": true,
+  "in_book": true,
+  "photo": "photo.jpg"
+}
