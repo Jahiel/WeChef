@@ -8,7 +8,7 @@ source text before the owner sees it (`recipe_text.ground`).
 import logging
 import re
 
-import httpx
+import httpx2
 from google import genai
 from google.genai import errors, types
 from pydantic import ValidationError
@@ -124,7 +124,7 @@ class GeminiBackup:
             return TextRecipe.model_validate_json(response.text)
         except errors.APIError as error:
             raise map_api_error(error) from None
-        except httpx.HTTPError:
+        except httpx2.HTTPError:  # google-genai's transport: network failures surface as these
             raise ExtractionError("Gemini injoignable") from None
         except ValidationError:
             raise ExtractionError("réponse Gemini invalide") from None
