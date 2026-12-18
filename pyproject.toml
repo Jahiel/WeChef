@@ -16,7 +16,8 @@ dependencies = [
     "python-multipart>=0.0.18",
     "pydantic>=2.14",
     "pydantic-settings>=2.6",
-    "google-genai>=2.31",
+    "google-genai>=3.9",
+    "httpx2>=2",
     # TikTok rejects non-impersonated listing requests; the extra pins a compatible curl_cffi.
     "yt-dlp[curl-cffi]>=2026.8.19",
     "gallery-dl>=1.32.16",
@@ -29,7 +30,7 @@ dependencies = [
 wechef = "wechef.cli:main"
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "pytest-cov>=6", "ruff>=0.8", "mypy>=1.14", "pip-audit>=2.8", "httpx2>=2"]
+dev = ["pytest>=8", "pytest-cov>=6", "ruff>=0.8", "mypy>=1.14", "pip-audit>=2.8"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
