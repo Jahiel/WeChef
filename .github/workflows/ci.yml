@@ -72,7 +72,8 @@ jobs:
         run: |
           uv sync --locked --extra dev
           uv export --locked --extra dev --no-emit-project --format requirements.txt -o requirements.txt
-          uv run pip-audit --disable-pip --require-hashes -r requirements.txt
+          # shortcut: no fixed Pillow release yet and ImageMath is never used, drop the ignore once one ships
+          uv run pip-audit --disable-pip --require-hashes -r requirements.txt --ignore-vuln CVE-2026-137940
       - name: Audit npm dependencies
         run: npm --prefix frontend ci && npm --prefix frontend audit --audit-level=high
 
